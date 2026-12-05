@@ -23,6 +23,7 @@ Guru99| [guru99.com](https://guru99.com)
 Scrimba| [scrimba.com](https://scrimba.com)
 Harvard CS50| [cs50.harvard.edu](https://cs50.harvard.edu/x/2023/)
 HTML Dog| [htmldog.com](https://htmldog.com)
+JSON parsing precision guide| [BestJSON: Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
 
 ### YouTube Channels to learn Web Development
 |Name|Website|
